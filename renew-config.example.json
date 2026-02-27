@@ -1,0 +1,21 @@
+{
+  "api_key_env": "PORKBUN_API_KEY",
+  "secret_api_key_env": "PORKBUN_SECRET_API_KEY",
+  "env_file": "./.env",
+  "domains": [
+    "example.com",
+    "api.example.com"
+  ],
+  "nginx_enabled": true,
+  "nginx_action": "reload",
+  "non_nginx_hook": "/usr/local/bin/restart-non-nginx-services.sh",
+  "domain_hooks": {
+    "api.example.com": "/usr/local/bin/restart-api-service.sh"
+  },
+  "cert_base_dir": "/etc/ssl/certs",
+  "key_base_dir": "/etc/ssl/private",
+  "cert_filename": "fullchain.pem",
+  "key_filename": "privkey.pem",
+  "public_key_filename": "pubkey.pem",
+  "api_base_url": "https://api.porkbun.com/api/json/v3"
+}
